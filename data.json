@@ -1,20 +1,20 @@
 {
   "prices": {
     "AAPL": {
-      "price": 346.455,
-      "changePercent": 0.169,
+      "price": 351.67,
+      "changePercent": 0.632,
       "currency": "USD",
       "name": "Apple Inc.",
       "type": "aktie",
-      "updatedAt": "2026-12-07T16:35:28.434362+00:00"
+      "updatedAt": "2026-12-08T16:59:39.668030+00:00"
     },
     "AMZN": {
-      "price": 255.49,
-      "changePercent": 0.381,
+      "price": 259.27,
+      "changePercent": 1.571,
       "currency": "USD",
       "name": "Amazon.com, Inc.",
       "type": "aktie",
-      "updatedAt": "2026-12-07T16:35:28.499191+00:00"
+      "updatedAt": "2026-12-08T16:59:39.779181+00:00"
     },
     "ATCO-B.ST": {
       "price": 170.05,
@@ -65,12 +65,12 @@
       "updatedAt": "2026-12-04T14:05:36.081120+00:00"
     },
     "GOOG": {
-      "price": 285.305,
-      "changePercent": 1.341,
+      "price": 281.44,
+      "changePercent": -0.894,
       "currency": "USD",
       "name": "Alphabet Inc.",
       "type": "aktie",
-      "updatedAt": "2026-12-07T16:35:28.599183+00:00"
+      "updatedAt": "2026-12-08T16:59:39.899579+00:00"
     },
     "INVE-A.ST": {
       "price": 414.0,
@@ -81,12 +81,12 @@
       "updatedAt": "2026-12-04T14:05:36.162948+00:00"
     },
     "KO": {
-      "price": 96.095,
-      "changePercent": 0.392,
+      "price": 96.515,
+      "changePercent": 0.182,
       "currency": "USD",
       "name": "The Coca-Cola Company",
       "type": "aktie",
-      "updatedAt": "2026-12-07T16:35:28.726248+00:00"
+      "updatedAt": "2026-12-08T16:59:40.055070+00:00"
     },
     "LATO-B.ST": {
       "price": 222.0,
@@ -105,12 +105,12 @@
       "updatedAt": "2026-12-04T14:05:36.289828+00:00"
     },
     "MSFT": {
-      "price": 453.585,
-      "changePercent": 0.797,
+      "price": 469.849,
+      "changePercent": 2.46,
       "currency": "USD",
       "name": "Microsoft Corporation",
       "type": "aktie",
-      "updatedAt": "2026-12-07T16:35:28.766044+00:00"
+      "updatedAt": "2026-12-08T16:59:40.184929+00:00"
     },
     "NDA-SE.ST": {
       "price": 182.4,
@@ -121,12 +121,12 @@
       "updatedAt": "2026-12-04T14:05:36.454414+00:00"
     },
     "NVDA": {
-      "price": 130.48,
-      "changePercent": -6.001,
+      "price": 129.575,
+      "changePercent": -0.99,
       "currency": "USD",
       "name": "NVIDIA Corporation",
       "type": "aktie",
-      "updatedAt": "2026-12-07T16:35:28.829227+00:00"
+      "updatedAt": "2026-12-08T16:59:40.312592+00:00"
     },
     "SE0000538944": {
       "price": 1715.35,
@@ -199,20 +199,20 @@
       "updatedAt": "2026-12-04T14:05:37.366898+00:00"
     },
     "TSLA": {
-      "price": 367.677,
-      "changePercent": -10.465,
+      "price": 355.8,
+      "changePercent": -3.347,
       "currency": "USD",
       "name": "Tesla, Inc.",
       "type": "aktie",
-      "updatedAt": "2026-12-07T16:35:29.377980+00:00"
+      "updatedAt": "2026-12-08T16:59:41.307512+00:00"
     },
     "VARO.XD": {
-      "price": 45.085,
-      "changePercent": 1.703,
+      "price": 45.12,
+      "changePercent": 0.078,
       "currency": "NOK",
       "name": "Var Energi ASA",
       "type": "aktie",
-      "updatedAt": "2026-12-07T16:35:29.440210+00:00"
+      "updatedAt": "2026-12-08T16:59:41.566246+00:00"
     },
     "VOLV-B.ST": {
       "price": 346.3,
@@ -232,51 +232,51 @@
     }
   },
   "fx": {
-    "DKK": 1.4991,
-    "EUR": 11.2189,
-    "GBP": 13.4074,
-    "NOK": 1.0408,
-    "USD": 10.3289,
-    "updatedAt": "2026-12-08T05:25:53.246095+00:00"
+    "DKK": 1.5023,
+    "EUR": 11.2444,
+    "GBP": 13.4591,
+    "NOK": 1.0478,
+    "USD": 10.346,
+    "updatedAt": "2026-12-08T16:59:45.016997+00:00"
   },
   "news": {
     "items": [
       {
-        "title": "Priserna på lägenheterna i Stockholm lyfter: &quot;Het som julglöggen”",
-        "url": "https://www.placera.se/nyheter/priserna-pa-lagenheterna-i-stockholm-lyfter-het-som-julgloggen-2026-12-08"
+        "title": "Stockholmsbörsen stängde kring nollan – Rusta rusade",
+        "url": "https://www.placera.se/nyheter/stockholmsborsen-stangde-kring-nollan-rusta-rusade-2026-12-08"
       },
       {
-        "title": "Conni Jonsson miljardsäljer i EQT",
-        "url": "https://www.placera.se/nyheter/conni-jonsson-miljardsaljer-i-eqt-2026-12-07"
+        "title": "Blackrock svänger: Ser köpläge i USA",
+        "url": "https://www.placera.se/nyheter/blackrock-svanger-ser-koplage-i-usa-2026-12-08"
       },
       {
-        "title": "Börsen backade 0,1% under måndagen",
-        "url": "https://www.placera.se/nyheter/borsen-backade-0-1-under-mandagen-2026-12-07"
+        "title": "Rusta rusar på oväntat vinstlyft",
+        "url": "https://www.placera.se/nyheter/rusta-rusar-pa-ovantat-vinstlyft-2026-12-08"
       },
       {
-        "title": "Nytt nej till SBB:s bud: &quot;Kan alltid göra saker bättre&quot;",
-        "url": "https://www.placera.se/nyheter/nytt-nej-till-sbb-s-bud-kan-alltid-gora-saker-battre-2026-12-07"
+        "title": "Utbudet av globala ETF:er ökar",
+        "url": "https://www.placera.se/nyheter/utbudet-av-globala-etf-er-okar-2026-12-08"
       },
       {
-        "title": "Förvaltaren dömer ut Nvidia – satsar på Anthropic",
-        "url": "https://www.placera.se/nyheter/forvaltaren-domer-ut-nvidia-satsar-pa-anthropic-2026-12-07"
+        "title": "Sandvik tar två gruvordrar i USA värda 500 miljoner kronor",
+        "url": "https://www.placera.se/nyheter/sandvik-tar-tva-gruvordrar-i-usa-varda-500-miljoner-kronor-2026-12-08"
       },
       {
-        "title": "Nvidia och Tesla rasar",
-        "url": "https://www.placera.se/nyheter/nvidia-och-tesla-rasar-2026-12-07"
+        "title": "Trump försvarar Nvidia – kritiserar amerikanska senatorer",
+        "url": "https://www.placera.se/nyheter/trump-forsvarar-nvidia-kritiserar-amerikanska-senatorer-2026-12-08"
       },
       {
-        "title": "Saab och SKF kan bli vinnare 2027 – om storbanken får rätt",
-        "url": "https://www.placera.se/nyheter/saab-och-skf-kan-bli-vinnare-2027-om-storbanken-far-ratt-2026-12-07"
+        "title": "Globala direktinvesteringar väntas minska med 16% i år",
+        "url": "https://www.placera.se/nyheter/globala-direktinvesteringar-vantas-minska-med-16-i-ar-2026-12-08"
       },
       {
-        "title": "New York Times köper Letterboxd för 330 miljoner dollar",
-        "url": "https://www.placera.se/nyheter/new-york-times-koper-letterboxd-for-330-miljoner-dollar-2026-12-07"
+        "title": "Boliden mot strömmen på grön börs",
+        "url": "https://www.placera.se/nyheter/boliden-mot-strommen-pa-gron-bors-2026-12-08"
       }
     ],
-    "updatedAt": "2026-12-08T05:25:54.466847+00:00"
+    "updatedAt": "2026-12-08T16:59:46.796983+00:00"
   },
-  "updatedAt": "2026-12-08T05:25:54.466911+00:00",
+  "updatedAt": "2026-12-08T16:59:46.797042+00:00",
   "indices": {
     "omx": {
       "value": 3372.4338,
@@ -342,50 +342,144 @@
       "updatedAt": "2026-12-04T14:05:37.564650+00:00"
     },
     "ndx": {
-      "value": 26415.127,
-      "changeAbs": -480.26,
-      "changePercent": -1.785,
-      "previousClose": 26895.387,
+      "value": 26548.54,
+      "changeAbs": 94.355,
+      "changePercent": 0.357,
+      "previousClose": 26454.184,
       "series": [
-        26497.4,
-        26500.57,
-        26529.16,
-        26554.85,
-        26520.25,
-        26468.72,
-        26465.22,
-        26400.03,
-        26421.93,
-        26415.13
+        26692.17,
+        26609.93,
+        26555.96,
+        26572.84,
+        26502.24,
+        26490.6,
+        26492.99,
+        26490.63,
+        26527.21,
+        26556.46,
+        26548.54
       ],
       "seriesTimes": [
-        1796653800,
-        1796654700,
-        1796655600,
-        1796656500,
-        1796657400,
-        1796658300,
-        1796659200,
-        1796660100,
-        1796661000,
-        1796661326
+        1796740200,
+        1796741100,
+        1796742000,
+        1796742900,
+        1796743800,
+        1796744700,
+        1796745600,
+        1796746500,
+        1796747400,
+        1796748300,
+        1796749178
       ],
-      "updatedAt": "2026-12-07T16:35:29.543554+00:00"
+      "updatedAt": "2026-12-08T16:59:41.677707+00:00"
     },
     "gold": {
-      "value": 3776.02,
-      "changeAbs": -2.39,
-      "changePercent": -0.063,
-      "updatedAt": "2026-12-08T05:25:52.329580+00:00",
+      "value": 3774.39,
+      "changeAbs": -4.02,
+      "changePercent": -0.106,
+      "updatedAt": "2026-12-08T16:59:42.683412+00:00",
       "series": [
         3801.6,
-        3795.4,
-        3800.7
+        3797.3,
+        3803.8,
+        3803.0,
+        3809.2,
+        3811.5,
+        3808.1,
+        3810.7,
+        3811.5,
+        3808.5,
+        3800.5,
+        3806.5,
+        3805.9,
+        3805.4,
+        3805.0,
+        3800.0,
+        3797.5,
+        3807.4,
+        3804.6,
+        3803.9,
+        3806.2,
+        3808.8,
+        3803.5,
+        3806.2,
+        3810.0,
+        3809.2,
+        3807.2,
+        3807.9,
+        3801.1,
+        3798.7,
+        3794.4,
+        3796.9,
+        3794.5,
+        3784.2,
+        3790.4,
+        3793.6,
+        3798.1,
+        3808.1,
+        3803.7,
+        3811.5,
+        3802.5,
+        3799.8,
+        3806.0,
+        3799.7,
+        3799.2,
+        3803.5,
+        3796.8,
+        3793.9,
+        3793.7
       ],
       "seriesTimes": [
         1796706000,
         1796706900,
-        1796706932
+        1796707800,
+        1796708700,
+        1796709600,
+        1796710500,
+        1796711400,
+        1796712300,
+        1796713200,
+        1796714100,
+        1796715000,
+        1796715900,
+        1796716800,
+        1796717700,
+        1796718600,
+        1796719500,
+        1796720400,
+        1796721300,
+        1796722200,
+        1796723100,
+        1796724000,
+        1796724900,
+        1796725800,
+        1796726700,
+        1796727600,
+        1796728500,
+        1796729400,
+        1796730300,
+        1796731200,
+        1796732100,
+        1796733000,
+        1796733900,
+        1796734800,
+        1796735700,
+        1796736600,
+        1796737500,
+        1796738400,
+        1796739300,
+        1796740200,
+        1796741100,
+        1796742000,
+        1796742900,
+        1796743800,
+        1796744700,
+        1796745600,
+        1796746500,
+        1796747400,
+        1796748300,
+        1796748571
       ]
     }
   },
@@ -1664,13 +1758,6 @@
     "ndx": {
       "w1": {
         "series": [
-          27193.26,
-          27424.19,
-          27417.67,
-          27429.48,
-          27492.63,
-          27530.11,
-          27520.47,
           27228.9,
           27312.2,
           27409.63,
@@ -1694,17 +1781,17 @@
           26895.92,
           26554.85,
           26400.03,
-          26421.93,
-          26415.13
+          26395.1,
+          26425.78,
+          26389.24,
+          26409.71,
+          26454.95,
+          26572.84,
+          26490.63,
+          26556.46,
+          26548.54
         ],
         "seriesTimes": [
-          1796135400,
-          1796139000,
-          1796142600,
-          1796146200,
-          1796149800,
-          1796153400,
-          1796157000,
           1796221800,
           1796225400,
           1796229000,
@@ -1729,7 +1816,14 @@
           1796653800,
           1796657400,
           1796661000,
-          1796661326
+          1796664600,
+          1796668200,
+          1796671800,
+          1796675400,
+          1796740200,
+          1796743800,
+          1796747400,
+          1796749178
         ]
       },
       "m1": {
@@ -1753,7 +1847,8 @@
           27367.56,
           27610.99,
           26895.39,
-          26415.13
+          26454.18,
+          26548.54
         ],
         "seriesTimes": [
           1794234600,
@@ -1775,7 +1870,8 @@
           1796221800,
           1796308200,
           1796394600,
-          1796653800
+          1796653800,
+          1796740200
         ]
       },
       "m3": {
@@ -1843,7 +1939,8 @@
           27367.56,
           27610.99,
           26895.39,
-          26415.13
+          26454.18,
+          26548.54
         ],
         "seriesTimes": [
           1788874200,
@@ -1909,7 +2006,8 @@
           1796221800,
           1796308200,
           1796394600,
-          1796653800
+          1796653800,
+          1796740200
         ]
       },
       "ytd": {
@@ -2147,7 +2245,8 @@
           27367.56,
           27610.99,
           26895.39,
-          26415.13
+          26454.18,
+          26548.54
         ],
         "seriesTimes": [
           1767364200,
@@ -2383,7 +2482,8 @@
           1796221800,
           1796308200,
           1796394600,
-          1796653800
+          1796653800,
+          1796740200
         ]
       },
       "y1": {
@@ -2638,7 +2738,8 @@
           27367.56,
           27610.99,
           26895.39,
-          26415.13
+          26454.18,
+          26548.54
         ],
         "seriesTimes": [
           1765204200,
@@ -2891,25 +2992,26 @@
           1796221800,
           1796308200,
           1796394600,
-          1796653800
+          1796653800,
+          1796740200
         ]
       },
-      "updatedAt": "2026-12-07T16:35:30.002863+00:00"
+      "updatedAt": "2026-12-08T16:59:42.343728+00:00"
     },
     "gold": {
       "w1": {
         "series": [
           3675.3,
           3707.3,
-          3689.1,
+          3689.6,
           3677.1,
           3724.3,
           3761.8,
-          3763.6,
+          3763.5,
           3780.5,
-          3775.7,
+          3775.3,
           3788.1,
-          3774.7,
+          3775.5,
           3763.5,
           3776.3,
           3780.6,
@@ -2919,25 +3021,25 @@
           3752.8,
           3765.9,
           3758.0,
-          3722.3,
+          3721.8,
           3713.9,
           3697.6,
           3668.1,
-          3669.2,
-          3654.4,
+          3669.6,
+          3654.3,
           3665.1,
-          3664.0,
+          3663.9,
           3669.1,
           3679.2,
           3672.1,
-          3731.9,
+          3732.9,
           3749.9,
           3756.9,
           3790.7,
           3787.5,
           3791.3,
           3808.9,
-          3811.0,
+          3811.2,
           3783.3,
           3835.0,
           3817.9,
@@ -2946,7 +3048,7 @@
           3791.1,
           3792.1,
           3780.0,
-          3789.4,
+          3789.7,
           3793.1,
           3819.7,
           3801.5,
@@ -2954,8 +3056,8 @@
           3785.5,
           3785.0,
           3781.8,
-          3808.2,
-          3781.7,
+          3808.3,
+          3781.8,
           3781.8,
           3775.0,
           3782.7,
@@ -2967,9 +3069,20 @@
           3810.6,
           3805.4,
           3814.2,
-          3803.6,
-          3800.7,
-          3800.7
+          3799.6,
+          3803.0,
+          3810.7,
+          3806.5,
+          3800.0,
+          3803.9,
+          3806.2,
+          3807.9,
+          3796.9,
+          3793.6,
+          3811.5,
+          3799.7,
+          3794.0,
+          3793.7
         ],
         "seriesTimes": [
           1796274000,
@@ -3042,7 +3155,18 @@
           1796698800,
           1796702400,
           1796706000,
-          1796706932
+          1796709600,
+          1796713200,
+          1796716800,
+          1796720400,
+          1796724000,
+          1796727600,
+          1796731200,
+          1796734800,
+          1796738400,
+          1796742000,
+          1796745600,
+          1796748571
         ]
       },
       "m1": {
@@ -3067,7 +3191,7 @@
           3770.9,
           3783.3,
           3784.8,
-          3800.7
+          3793.7
         ],
         "seriesTimes": [
           1794200400,
@@ -3159,7 +3283,7 @@
           3770.9,
           3783.3,
           3784.8,
-          3800.7
+          3793.7
         ],
         "seriesTimes": [
           1788840000,
@@ -3465,7 +3589,7 @@
           3770.9,
           3783.3,
           3784.8,
-          3800.7
+          3793.7
         ],
         "seriesTimes": [
           1767330000,
@@ -3958,7 +4082,7 @@
           3770.9,
           3783.3,
           3784.8,
-          3800.7
+          3793.7
         ],
         "seriesTimes": [
           1765170000,
@@ -4215,45 +4339,45 @@
           1796706000
         ]
       },
-      "updatedAt": "2026-12-08T05:25:52.652087+00:00"
+      "updatedAt": "2026-12-08T16:59:43.470896+00:00"
     }
   },
   "signals": {
     "omx": {
       "signal": "neutral",
       "since": "2026-09-10T23:23:48.417416+00:00",
-      "price": 3357.02,
-      "ma20": 3355.75,
-      "ma50": 3352.66,
-      "rsi": 58.78,
-      "macdHist": -0.024,
+      "price": 3353.16,
+      "ma20": 3359.8,
+      "ma50": 3363.96,
+      "rsi": 33.81,
+      "macdHist": -0.536,
       "volumeOk": false,
       "dailyTrend": "up",
-      "updatedAt": "2026-12-08T05:25:52.790743+00:00"
+      "updatedAt": "2026-12-08T16:59:43.769123+00:00"
     },
     "ndx": {
       "signal": "neutral",
       "since": "2026-09-10T23:23:48.926371+00:00",
-      "price": 26454.18,
-      "ma20": 26404.4,
-      "ma50": 26413.07,
-      "rsi": 57.68,
-      "macdHist": 8.044,
+      "price": 26548.54,
+      "ma20": 26521.81,
+      "ma50": 26502.09,
+      "rsi": 53.24,
+      "macdHist": 4.232,
       "volumeOk": false,
       "dailyTrend": "down",
-      "updatedAt": "2026-12-08T05:25:52.913723+00:00"
+      "updatedAt": "2026-12-08T16:59:44.075401+00:00"
     },
     "gold": {
       "signal": "neutral",
       "since": "2026-09-10T23:23:49.572141+00:00",
-      "price": 3800.7,
-      "ma20": 3806.23,
-      "ma50": 3805.31,
-      "rsi": 43.43,
-      "macdHist": -0.726,
+      "price": 3793.7,
+      "ma20": 3799.88,
+      "ma50": 3799.09,
+      "rsi": 40.55,
+      "macdHist": -0.88,
       "volumeOk": false,
       "dailyTrend": "down",
-      "updatedAt": "2026-12-08T05:25:52.981096+00:00"
+      "updatedAt": "2026-12-08T16:59:44.392368+00:00"
     }
   }
 }

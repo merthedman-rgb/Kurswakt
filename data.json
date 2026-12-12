@@ -232,15 +232,19 @@
     }
   },
   "fx": {
-    "DKK": 1.505,
-    "EUR": 11.2663,
-    "GBP": 13.4944,
-    "NOK": 1.0468,
-    "USD": 10.4475,
-    "updatedAt": "2026-12-11T21:38:36.125363+00:00"
+    "DKK": 1.5044,
+    "EUR": 11.2675,
+    "GBP": 13.4932,
+    "NOK": 1.0487,
+    "USD": 10.444,
+    "updatedAt": "2026-12-12T11:30:03.862350+00:00"
   },
   "news": {
     "items": [
+      {
+        "title": "Förvaltaren vill hinna före läkemedelsjättarna",
+        "url": "https://www.placera.se/nyheter/forvaltaren-vill-hinna-fore-lakemedelsjattarna-2026-12-12"
+      },
       {
         "title": "Stockholmsbörsen backade 0,6% under fredagen – Volvo Cars rasade",
         "url": "https://www.placera.se/nyheter/stockholmsborsen-backade-0-6-under-fredagen-volvo-cars-rasade-2026-12-11"
@@ -268,15 +272,11 @@
       {
         "title": "Svolders VD om småbolagen: &quot;Mer positiv inför 2027&quot;",
         "url": "https://www.placera.se/nyheter/svolders-vd-om-smabolagen-mer-positiv-infor-2027-2026-12-11"
-      },
-      {
-        "title": "OMXS30 på väg mot minusvecka",
-        "url": "https://www.placera.se/nyheter/omxs30-pa-vag-mot-minusvecka-2026-12-11"
       }
     ],
-    "updatedAt": "2026-12-11T21:38:37.040268+00:00"
+    "updatedAt": "2026-12-12T11:30:04.761466+00:00"
   },
-  "updatedAt": "2026-12-11T21:38:37.040338+00:00",
+  "updatedAt": "2026-12-12T11:30:04.761532+00:00",
   "indices": {
     "omx": {
       "value": 3372.4338,
@@ -389,10 +389,10 @@
       "updatedAt": "2026-12-09T18:38:24.266449+00:00"
     },
     "gold": {
-      "value": 3725.61,
-      "changeAbs": 60.48,
-      "changePercent": 1.65,
-      "updatedAt": "2026-12-11T21:38:34.631209+00:00",
+      "value": 3731.68,
+      "changeAbs": 66.55,
+      "changePercent": 1.816,
+      "updatedAt": "2026-12-12T11:30:02.702956+00:00",
       "series": [
         3674.4,
         3676.2,
@@ -460,7 +460,8 @@
         3742.9,
         3748.4,
         3748.8,
-        3751.2
+        3751.8,
+        3743.7
       ],
       "seriesTimes": [
         1796965200,
@@ -529,7 +530,8 @@
         1797021900,
         1797022800,
         1797023700,
-        1797024508
+        1797024600,
+        1797025500
       ]
     }
   },
@@ -3167,8 +3169,7 @@
           3749.0,
           3743.9,
           3742.9,
-          3749.4,
-          3751.2
+          3743.7
         ],
         "seriesTimes": [
           1796619600,
@@ -3279,13 +3280,11 @@
           1797012000,
           1797015600,
           1797019200,
-          1797022800,
-          1797024508
+          1797022800
         ]
       },
       "m1": {
         "series": [
-          4000.5,
           3885.3,
           3886.3,
           3853.0,
@@ -3306,10 +3305,9 @@
           3797.1,
           3801.8,
           3745.8,
-          3751.2
+          3743.7
         ],
         "seriesTimes": [
-          1794373200,
           1794459600,
           1794546000,
           1794805200,
@@ -3335,7 +3333,6 @@
       },
       "m3": {
         "series": [
-          4408.9,
           4351.9,
           4332.8,
           4387.5,
@@ -3399,10 +3396,9 @@
           3797.1,
           3801.8,
           3745.8,
-          3751.2
+          3743.7
         ],
         "seriesTimes": [
-          1789099200,
           1789358400,
           1789444800,
           1789531200,
@@ -3708,7 +3704,7 @@
           3797.1,
           3801.8,
           3745.8,
-          3751.2
+          3743.7
         ],
         "seriesTimes": [
           1767330000,
@@ -3953,7 +3949,6 @@
       },
       "y1": {
         "series": [
-          4313.0,
           4328.3,
           4335.2,
           4332.3,
@@ -4204,10 +4199,9 @@
           3797.1,
           3801.8,
           3745.8,
-          3751.2
+          3743.7
         ],
         "seriesTimes": [
-          1765429200,
           1765515600,
           1765774800,
           1765861200,
@@ -4461,7 +4455,7 @@
           1796965200
         ]
       },
-      "updatedAt": "2026-12-11T21:38:35.191337+00:00"
+      "updatedAt": "2026-12-12T11:30:03.151838+00:00"
     }
   },
   "signals": {
@@ -4475,7 +4469,7 @@
       "macdHist": 1.475,
       "volumeOk": false,
       "dailyTrend": "up",
-      "updatedAt": "2026-12-11T21:38:35.390170+00:00"
+      "updatedAt": "2026-12-12T11:30:03.300137+00:00"
     },
     "ndx": {
       "signal": "neutral",
@@ -4487,19 +4481,19 @@
       "macdHist": 2.697,
       "volumeOk": false,
       "dailyTrend": "down",
-      "updatedAt": "2026-12-11T21:38:35.606683+00:00"
+      "updatedAt": "2026-12-12T11:30:03.424146+00:00"
     },
     "gold": {
       "signal": "neutral",
       "since": "2026-09-10T23:23:49.572141+00:00",
-      "price": 3751.0,
-      "ma20": 3744.57,
-      "ma50": 3743.61,
-      "rsi": 65.35,
-      "macdHist": 0.752,
-      "volumeOk": false,
+      "price": 3743.7,
+      "ma20": 3746.67,
+      "ma50": 3745.05,
+      "rsi": 44.11,
+      "macdHist": 0.036,
+      "volumeOk": true,
       "dailyTrend": "down",
-      "updatedAt": "2026-12-11T21:38:35.772444+00:00"
+      "updatedAt": "2026-12-12T11:30:03.598598+00:00"
     }
   }
 }

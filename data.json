@@ -232,15 +232,27 @@
     }
   },
   "fx": {
-    "DKK": 1.5216,
-    "EUR": 11.389,
-    "GBP": 13.5895,
-    "NOK": 1.0496,
-    "USD": 10.6492,
-    "updatedAt": "2026-12-16T15:44:55.273358+00:00"
+    "DKK": 1.5184,
+    "EUR": 11.3671,
+    "GBP": 13.5928,
+    "NOK": 1.047,
+    "USD": 10.6501,
+    "updatedAt": "2026-12-16T22:46:55.115948+00:00"
   },
   "news": {
     "items": [
+      {
+        "title": "Stockholmsbörsen tyngdes av bankerna och Saab",
+        "url": "https://www.placera.se/nyheter/stockholmsborsen-tyngdes-av-bankerna-och-saab-2026-12-16"
+      },
+      {
+        "title": "Tesla ansöker om tillstånd för förarlösa tester",
+        "url": "https://www.placera.se/nyheter/tesla-ansoker-om-tillstand-for-forarlosa-tester-2026-12-16"
+      },
+      {
+        "title": "Rysk spannmålsexport via Östersjön rusar 930%",
+        "url": "https://www.placera.se/nyheter/rysk-spannmalsexport-via-ostersjon-rusar-930-2026-12-16"
+      },
       {
         "title": "SKF förvärvar för 110 miljoner dollar",
         "url": "https://www.placera.se/nyheter/skf-forvarvar-for-110-miljoner-dollar-2026-12-16"
@@ -260,23 +272,11 @@
       {
         "title": "Efter Tessin-krisen – VD tar över pressad husbyggare",
         "url": "https://www.placera.se/nyheter/efter-tessin-krisen-vd-tar-over-pressad-husbyggare-2026-12-16"
-      },
-      {
-        "title": "Energiministern: Hushåll i södra Sverige ska kompenseras",
-        "url": "https://www.placera.se/nyheter/energiministern-hushall-i-sodra-sverige-ska-kompenseras-2026-12-16"
-      },
-      {
-        "title": "Fyra amerikanska delstater stämmer ledande AI-bolag över säkerhetsrisker",
-        "url": "https://www.placera.se/nyheter/fyra-amerikanska-delstater-stammer-ledande-ai-bolag-over-sakerhetsrisker-2026-12-16"
-      },
-      {
-        "title": "Volvo Cars backar på sur börs",
-        "url": "https://www.placera.se/nyheter/volvo-cars-backar-pa-sur-bors-2026-12-16"
       }
     ],
-    "updatedAt": "2026-12-16T15:44:56.520445+00:00"
+    "updatedAt": "2026-12-16T22:46:56.086284+00:00"
   },
-  "updatedAt": "2026-12-16T15:44:56.520529+00:00",
+  "updatedAt": "2026-12-16T22:46:56.086347+00:00",
   "indices": {
     "omx": {
       "value": 3212.4446,
@@ -377,10 +377,10 @@
       "updatedAt": "2026-12-16T15:44:50.121125+00:00"
     },
     "gold": {
-      "value": 3629.57,
-      "changeAbs": -65.24,
-      "changePercent": -1.766,
-      "updatedAt": "2026-12-16T15:44:51.663246+00:00",
+      "value": 3656.86,
+      "changeAbs": -37.95,
+      "changePercent": -1.027,
+      "updatedAt": "2026-12-16T22:46:53.616536+00:00",
       "series": [
         3713.5,
         3709.8,
@@ -424,8 +424,33 @@
         3665.5,
         3651.1,
         3650.2,
-        3647.7,
-        3651.6
+        3647.5,
+        3637.6,
+        3648.3,
+        3636.5,
+        3637.7,
+        3644.3,
+        3645.4,
+        3641.5,
+        3647.4,
+        3641.7,
+        3638.7,
+        3638.7,
+        3647.9,
+        3654.0,
+        3663.9,
+        3659.3,
+        3659.3,
+        3666.2,
+        3663.6,
+        3670.8,
+        3667.7,
+        3677.9,
+        3675.5,
+        3680.0,
+        3679.3,
+        3676.5,
+        3676.5
       ],
       "seriesTimes": [
         1797397200,
@@ -471,7 +496,32 @@
         1797433200,
         1797434100,
         1797435000,
-        1797435289
+        1797435900,
+        1797436800,
+        1797437700,
+        1797438600,
+        1797439500,
+        1797440400,
+        1797441300,
+        1797442200,
+        1797443100,
+        1797444000,
+        1797444900,
+        1797445800,
+        1797446700,
+        1797447600,
+        1797448500,
+        1797449400,
+        1797450300,
+        1797451200,
+        1797452100,
+        1797453000,
+        1797453900,
+        1797454800,
+        1797455700,
+        1797456600,
+        1797457500,
+        1797458399
       ]
     }
   },
@@ -3102,8 +3152,14 @@
           3678.9,
           3660.9,
           3665.5,
-          3651.3,
-          3651.6
+          3637.6,
+          3644.3,
+          3641.7,
+          3654.0,
+          3666.2,
+          3677.9,
+          3676.5,
+          3676.5
         ],
         "seriesTimes": [
           1796965200,
@@ -3186,7 +3242,13 @@
           1797426000,
           1797429600,
           1797433200,
-          1797435289
+          1797436800,
+          1797440400,
+          1797444000,
+          1797447600,
+          1797451200,
+          1797454800,
+          1797458399
         ]
       },
       "m1": {
@@ -3212,7 +3274,7 @@
           3743.7,
           3689.6,
           3738.1,
-          3651.6
+          3676.5
         ],
         "seriesTimes": [
           1794805200,
@@ -3305,7 +3367,7 @@
           3743.7,
           3689.6,
           3738.1,
-          3651.6
+          3676.5
         ],
         "seriesTimes": [
           1789531200,
@@ -3617,7 +3679,7 @@
           3743.7,
           3689.6,
           3738.1,
-          3651.6
+          3676.5
         ],
         "seriesTimes": [
           1767330000,
@@ -4116,7 +4178,7 @@
           3743.7,
           3689.6,
           3738.1,
-          3651.6
+          3676.5
         ],
         "seriesTimes": [
           1765861200,
@@ -4373,45 +4435,45 @@
           1797397200
         ]
       },
-      "updatedAt": "2026-12-16T15:44:52.788217+00:00"
+      "updatedAt": "2026-12-16T22:46:54.049110+00:00"
     }
   },
   "signals": {
     "omx": {
       "signal": "neutral",
       "since": "2026-09-10T23:23:48.417416+00:00",
-      "price": 3212.65,
-      "ma20": 3214.99,
-      "ma50": 3218.4,
-      "rsi": 42.66,
-      "macdHist": 0.212,
+      "price": 3210.96,
+      "ma20": 3212.83,
+      "ma50": 3217.36,
+      "rsi": 41.95,
+      "macdHist": -0.083,
       "volumeOk": false,
       "dailyTrend": "up",
-      "updatedAt": "2026-12-16T15:44:53.222730+00:00"
+      "updatedAt": "2026-12-16T22:46:54.368992+00:00"
     },
     "ndx": {
       "signal": "neutral",
       "since": "2026-09-10T23:23:48.926371+00:00",
-      "price": 25919.06,
-      "ma20": 25980.59,
-      "ma50": 25960.37,
-      "rsi": 44.29,
-      "macdHist": -9.392,
+      "price": 26252.68,
+      "ma20": 26289.53,
+      "ma50": 26169.5,
+      "rsi": 49.61,
+      "macdHist": -15.352,
       "volumeOk": false,
       "dailyTrend": "down",
-      "updatedAt": "2026-12-16T15:44:53.611486+00:00"
+      "updatedAt": "2026-12-16T22:46:54.527353+00:00"
     },
     "gold": {
       "signal": "neutral",
       "since": "2026-09-10T23:23:49.572141+00:00",
-      "price": 3651.6,
-      "ma20": 3656.96,
-      "ma50": 3665.33,
-      "rsi": 41.44,
-      "macdHist": -0.373,
+      "price": 3676.5,
+      "ma20": 3675.12,
+      "ma50": 3662.33,
+      "rsi": 60.2,
+      "macdHist": -0.789,
       "volumeOk": false,
       "dailyTrend": "down",
-      "updatedAt": "2026-12-16T15:44:54.178855+00:00"
+      "updatedAt": "2026-12-16T22:46:54.695673+00:00"
     }
   }
 }

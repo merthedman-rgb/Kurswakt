@@ -6,10 +6,7 @@
       "currency": "USD",
       "name": "Apple Inc.",
       "type": "aktie",
-      "updatedAt": "2026-12-24T18:42:18.147450+00:00",
-      "extendedPrice": 345.02,
-      "extendedChangePercent": 0.756,
-      "extendedSession": "post"
+      "updatedAt": "2026-12-25T18:13:16.121849+00:00"
     },
     "AMZN": {
       "price": 274.21,
@@ -17,10 +14,7 @@
       "currency": "USD",
       "name": "Amazon.com, Inc.",
       "type": "aktie",
-      "updatedAt": "2026-12-24T18:42:18.277367+00:00",
-      "extendedPrice": 273.9,
-      "extendedChangePercent": 0.242,
-      "extendedSession": "post"
+      "updatedAt": "2026-12-25T18:13:16.200825+00:00"
     },
     "ATCO-B.ST": {
       "price": 171.6,
@@ -76,10 +70,7 @@
       "currency": "USD",
       "name": "Alphabet Inc.",
       "type": "aktie",
-      "updatedAt": "2026-12-24T18:42:18.360678+00:00",
-      "extendedPrice": 287.7,
-      "extendedChangePercent": 0.771,
-      "extendedSession": "post"
+      "updatedAt": "2026-12-25T18:13:16.271940+00:00"
     },
     "INVE-A.ST": {
       "price": 419.0,
@@ -90,15 +81,12 @@
       "updatedAt": "2026-12-25T11:54:04.028022+00:00"
     },
     "KO": {
-      "price": 94.145,
-      "changePercent": 0.593,
+      "price": 94.07,
+      "changePercent": 0.513,
       "currency": "USD",
       "name": "The Coca-Cola Company",
       "type": "aktie",
-      "updatedAt": "2026-12-24T18:42:18.527373+00:00",
-      "extendedPrice": 94.06,
-      "extendedChangePercent": 0.502,
-      "extendedSession": "post"
+      "updatedAt": "2026-12-25T18:13:16.423272+00:00"
     },
     "LATO-B.ST": {
       "price": 220.1,
@@ -122,10 +110,7 @@
       "currency": "USD",
       "name": "Microsoft Corporation",
       "type": "aktie",
-      "updatedAt": "2026-12-24T18:42:18.632605+00:00",
-      "extendedPrice": 464.22,
-      "extendedChangePercent": 0.871,
-      "extendedSession": "post"
+      "updatedAt": "2026-12-25T18:13:16.515134+00:00"
     },
     "NDA-SE.ST": {
       "price": 179.6,
@@ -141,10 +126,7 @@
       "currency": "USD",
       "name": "NVIDIA Corporation",
       "type": "aktie",
-      "updatedAt": "2026-12-24T18:42:18.717470+00:00",
-      "extendedPrice": 141.117,
-      "extendedChangePercent": 0.218,
-      "extendedSession": "post"
+      "updatedAt": "2026-12-25T18:13:16.611722+00:00"
     },
     "SE0000538944": {
       "price": 1760.84,
@@ -222,10 +204,7 @@
       "currency": "USD",
       "name": "Tesla, Inc.",
       "type": "aktie",
-      "updatedAt": "2026-12-24T18:42:19.575761+00:00",
-      "extendedPrice": 393.0,
-      "extendedChangePercent": -0.259,
-      "extendedSession": "post"
+      "updatedAt": "2026-12-25T18:13:17.220496+00:00"
     },
     "VARO.XD": {
       "price": 44.07,
@@ -233,7 +212,7 @@
       "currency": "NOK",
       "name": "Var Energi ASA",
       "type": "aktie",
-      "updatedAt": "2026-12-24T18:42:19.713332+00:00"
+      "updatedAt": "2026-12-25T18:13:17.320482+00:00"
     },
     "VOLV-B.ST": {
       "price": 353.2,
@@ -253,12 +232,12 @@
     }
   },
   "fx": {
-    "DKK": 1.5001,
+    "DKK": 1.5009,
     "EUR": 11.2323,
     "GBP": 13.4342,
-    "NOK": 1.0535,
+    "NOK": 1.054,
     "USD": 10.4948,
-    "updatedAt": "2026-12-25T11:54:07.144854+00:00"
+    "updatedAt": "2026-12-25T18:13:19.431053+00:00"
   },
   "news": {
     "items": [
@@ -295,9 +274,9 @@
         "url": "https://www.placera.se/nyheter/kina-overvager-exportforbud-for-sallsynta-jordartsmetaller-2026-12-23"
       }
     ],
-    "updatedAt": "2026-12-25T11:54:08.519683+00:00"
+    "updatedAt": "2026-12-25T18:13:20.513990+00:00"
   },
-  "updatedAt": "2026-12-25T11:54:08.519755+00:00",
+  "updatedAt": "2026-12-25T18:13:20.514049+00:00",
   "indices": {
     "omx": {
       "value": 3364.9077,
@@ -383,20 +362,20 @@
         1798134300,
         1798135200
       ],
-      "updatedAt": "2026-12-24T18:42:19.798580+00:00"
+      "updatedAt": "2026-12-25T18:13:17.394571+00:00"
     },
     "gold": {
       "value": 3639.67,
       "changeAbs": 1.39,
       "changePercent": 0.038,
-      "updatedAt": "2026-12-25T11:54:06.158073+00:00",
+      "updatedAt": "2026-12-25T18:13:18.067138+00:00",
       "series": [
-        3645.5,
+        3645.6,
         3654.9,
         3661.8,
         3657.6,
         3654.6,
-        3649.5,
+        3649.3,
         3647.8,
         3649.0,
         3644.2,
@@ -1752,7 +1731,6 @@
           28073.79,
           28093.82,
           28059.87,
-          28011.6,
           28003.51
         ],
         "seriesTimes": [
@@ -1787,7 +1765,6 @@
           1798122600,
           1798126200,
           1798129800,
-          1798133400,
           1798135200
         ]
       },
@@ -2981,13 +2958,13 @@
           1798122600
         ]
       },
-      "updatedAt": "2026-12-24T18:42:20.431231+00:00"
+      "updatedAt": "2026-12-25T18:13:17.831305+00:00"
     },
     "gold": {
       "w1": {
         "series": [
           3691.8,
-          3703.1,
+          3703.2,
           3688.5,
           3668.5,
           3675.1,
@@ -3002,24 +2979,24 @@
           3655.0,
           3644.9,
           3642.0,
-          3646.8,
-          3644.6,
+          3646.9,
+          3644.8,
           3639.0,
           3635.5,
           3634.8,
           3634.7,
           3634.6,
           3641.9,
-          3632.5,
+          3632.2,
           3629.8,
-          3627.3,
+          3627.1,
           3628.9,
           3613.0,
           3624.2,
-          3608.8,
+          3609.0,
           3612.4,
           3617.2,
-          3603.6,
+          3603.5,
           3605.2,
           3606.4,
           3588.2,
@@ -3034,7 +3011,7 @@
           3615.8,
           3620.5,
           3618.9,
-          3613.0,
+          3612.9,
           3621.3,
           3609.0,
           3597.8,
@@ -3047,22 +3024,22 @@
           3617.5,
           3614.5,
           3591.6,
-          3596.5,
+          3596.4,
           3592.2,
-          3605.5,
+          3605.6,
           3625.3,
           3621.5,
           3626.5,
           3635.5,
           3641.4,
-          3632.5,
-          3627.6,
+          3632.3,
+          3627.4,
           3636.5,
           3650.0,
           3650.4,
           3657.5,
           3654.9,
-          3649.5,
+          3649.3,
           3648.0,
           3644.8,
           3646.7
@@ -4340,7 +4317,7 @@
           1798122600
         ]
       },
-      "updatedAt": "2026-12-25T11:54:06.503795+00:00"
+      "updatedAt": "2026-12-25T18:13:18.603010+00:00"
     }
   },
   "signals": {
@@ -4354,7 +4331,7 @@
       "macdHist": -0.141,
       "volumeOk": false,
       "dailyTrend": "up",
-      "updatedAt": "2026-12-25T11:54:06.640336+00:00"
+      "updatedAt": "2026-12-25T18:13:18.771812+00:00"
     },
     "ndx": {
       "signal": "neutral",
@@ -4366,19 +4343,19 @@
       "macdHist": -9.896,
       "volumeOk": true,
       "dailyTrend": "down",
-      "updatedAt": "2026-12-25T11:54:06.752372+00:00"
+      "updatedAt": "2026-12-25T18:13:18.938277+00:00"
     },
     "gold": {
       "signal": "short",
       "since": "2026-12-24T18:42:22.022600+00:00",
-      "price": 3646.2,
+      "price": 3646.1,
       "ma20": 3646.9,
-      "ma50": 3650.89,
-      "rsi": 45.79,
-      "macdHist": -0.102,
+      "ma50": 3650.87,
+      "rsi": 45.54,
+      "macdHist": -0.11,
       "volumeOk": true,
       "dailyTrend": "down",
-      "updatedAt": "2026-12-25T11:54:06.896025+00:00"
+      "updatedAt": "2026-12-25T18:13:19.186823+00:00"
     }
   }
 }

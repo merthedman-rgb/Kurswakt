@@ -232,15 +232,27 @@
     }
   },
   "fx": {
-    "DKK": 1.4976,
-    "EUR": 11.2138,
-    "GBP": 13.4413,
-    "NOK": 1.0565,
-    "USD": 10.5722,
-    "updatedAt": "2026-12-30T12:29:28.102684+00:00"
+    "DKK": 1.4994,
+    "EUR": 11.2256,
+    "GBP": 13.4525,
+    "NOK": 1.0572,
+    "USD": 10.5916,
+    "updatedAt": "2026-12-30T23:39:15.096301+00:00"
   },
   "news": {
     "items": [
+      {
+        "title": "Börsåret slutar på plus 17% för storbolagen",
+        "url": "https://www.placera.se/nyheter/borsaret-slutar-pa-plus-17-for-storbolagen-2026-12-30"
+      },
+      {
+        "title": "Årets vinnare och förlorare på börsen: Läkemedel i topp",
+        "url": "https://www.placera.se/nyheter/arets-vinnare-och-forlorare-pa-borsen-lakemedel-toppar-bada-listorna-2026-12-30"
+      },
+      {
+        "title": "Cybersäkerhetsaktier stiger i förhandeln",
+        "url": "https://www.placera.se/nyheter/cybersakerhetsaktier-stiger-i-forhandeln-2026-12-30"
+      },
       {
         "title": "Lyxjättens VD: Kunderna är sjuka – vi mjölkar dem som kor",
         "url": "https://www.placera.se/nyheter/lyxjattens-vd-kunderna-ar-sjuka-vi-mjolkar-dem-som-kor-2026-12-30"
@@ -260,23 +272,11 @@
       {
         "title": "Styrelseledamot i Scandi Standard miljonköper aktier",
         "url": "https://www.placera.se/nyheter/styrelseledamot-i-scandi-standard-miljonkoper-aktier-2026-12-30"
-      },
-      {
-        "title": "Storbanker och gruvjättar bland Nordnets mest köpta",
-        "url": "https://www.placera.se/nyheter/storbanker-och-gruvjattar-bland-nordnets-mest-kopta-2026-12-30"
-      },
-      {
-        "title": "Nvidia går om Investor som mest ägda aktie hos Montrose",
-        "url": "https://www.placera.se/nyheter/nvidia-gar-om-investor-som-mest-agda-aktie-hos-montrose-2026-12-30"
-      },
-      {
-        "title": "Små nedgångar på Wall Street",
-        "url": "https://www.placera.se/nyheter/sma-nedgangar-pa-wall-street-2026-12-30"
       }
     ],
-    "updatedAt": "2026-12-30T12:29:29.241507+00:00"
+    "updatedAt": "2026-12-30T23:39:16.198493+00:00"
   },
-  "updatedAt": "2026-12-30T12:29:29.241547+00:00",
+  "updatedAt": "2026-12-30T23:39:16.198559+00:00",
   "indices": {
     "omx": {
       "value": 3382.6313,
@@ -391,76 +391,10 @@
       "updatedAt": "2026-12-29T20:54:02.364814+00:00"
     },
     "gold": {
-      "value": 3536.81,
-      "changeAbs": -4.01,
-      "changePercent": -0.113,
-      "updatedAt": "2026-12-30T12:29:26.835803+00:00",
-      "series": [
-        3574.6,
-        3571.7,
-        3575.6,
-        3576.6,
-        3579.6,
-        3581.4,
-        3577.5,
-        3577.0,
-        3575.4,
-        3571.4,
-        3568.0,
-        3573.0,
-        3569.8,
-        3568.9,
-        3566.3,
-        3563.9,
-        3564.9,
-        3561.7,
-        3560.4,
-        3559.7,
-        3561.3,
-        3558.9,
-        3560.9,
-        3555.9,
-        3553.7,
-        3550.6,
-        3550.6,
-        3544.3,
-        3547.0,
-        3539.4,
-        3544.6
-      ],
-      "seriesTimes": [
-        1798606800,
-        1798607700,
-        1798608600,
-        1798609500,
-        1798610400,
-        1798611300,
-        1798612200,
-        1798613100,
-        1798614000,
-        1798614900,
-        1798615800,
-        1798616700,
-        1798617600,
-        1798618500,
-        1798619400,
-        1798620300,
-        1798621200,
-        1798622100,
-        1798623000,
-        1798623900,
-        1798624800,
-        1798625700,
-        1798626600,
-        1798627500,
-        1798628400,
-        1798629300,
-        1798630200,
-        1798631100,
-        1798632000,
-        1798632900,
-        1798633162
-      ]
+      "value": 3521.7,
+      "changeAbs": -19.12,
+      "changePercent": -0.54,
+      "updatedAt": "2026-12-30T23:39:14.423881+00:00"
     }
   },
   "indicesHistory": {
@@ -4366,26 +4300,26 @@
     "omx": {
       "signal": "neutral",
       "since": "2026-09-10T23:23:48.417416+00:00",
-      "price": 3384.52,
-      "ma20": 3384.72,
-      "ma50": 3387.34,
-      "rsi": 46.01,
-      "macdHist": 0.053,
+      "price": 3384.71,
+      "ma20": 3384.87,
+      "ma50": 3387.27,
+      "rsi": 46.68,
+      "macdHist": 0.091,
       "volumeOk": false,
       "dailyTrend": "up",
-      "updatedAt": "2026-12-30T12:29:27.431670+00:00"
+      "updatedAt": "2026-12-30T23:39:14.621614+00:00"
     },
     "ndx": {
       "signal": "neutral",
       "since": "2026-09-10T23:23:48.926371+00:00",
-      "price": 27755.77,
-      "ma20": 27735.02,
-      "ma50": 27766.5,
-      "rsi": 52.32,
-      "macdHist": 4.455,
+      "price": 27555.18,
+      "ma20": 27481.52,
+      "ma50": 27514.58,
+      "rsi": 60.76,
+      "macdHist": 14.358,
       "volumeOk": false,
       "dailyTrend": "down",
-      "updatedAt": "2026-12-30T12:29:27.585795+00:00"
+      "updatedAt": "2026-12-30T23:39:14.764093+00:00"
     },
     "gold": {
       "signal": "neutral",

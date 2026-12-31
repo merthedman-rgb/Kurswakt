@@ -232,12 +232,12 @@
     }
   },
   "fx": {
-    "DKK": 1.4994,
-    "EUR": 11.2256,
-    "GBP": 13.4525,
-    "NOK": 1.0572,
-    "USD": 10.5916,
-    "updatedAt": "2026-12-30T23:39:15.096301+00:00"
+    "DKK": 1.4986,
+    "EUR": 11.2178,
+    "GBP": 13.4396,
+    "NOK": 1.0567,
+    "USD": 10.5814,
+    "updatedAt": "2026-12-31T00:49:40.559308+00:00"
   },
   "news": {
     "items": [
@@ -274,9 +274,9 @@
         "url": "https://www.placera.se/nyheter/styrelseledamot-i-scandi-standard-miljonkoper-aktier-2026-12-30"
       }
     ],
-    "updatedAt": "2026-12-30T23:39:16.198493+00:00"
+    "updatedAt": "2026-12-31T00:49:41.624236+00:00"
   },
-  "updatedAt": "2026-12-30T23:39:16.198559+00:00",
+  "updatedAt": "2026-12-31T00:49:41.624302+00:00",
   "indices": {
     "omx": {
       "value": 3382.6313,
@@ -391,10 +391,10 @@
       "updatedAt": "2026-12-29T20:54:02.364814+00:00"
     },
     "gold": {
-      "value": 3521.7,
-      "changeAbs": -19.12,
-      "changePercent": -0.54,
-      "updatedAt": "2026-12-30T23:39:14.423881+00:00"
+      "value": 3520.47,
+      "changeAbs": -0.15,
+      "changePercent": -0.004,
+      "updatedAt": "2026-12-31T00:49:39.863296+00:00"
     }
   },
   "indicesHistory": {
@@ -4307,7 +4307,7 @@
       "macdHist": 0.091,
       "volumeOk": false,
       "dailyTrend": "up",
-      "updatedAt": "2026-12-30T23:39:14.621614+00:00"
+      "updatedAt": "2026-12-31T00:49:40.044593+00:00"
     },
     "ndx": {
       "signal": "neutral",
@@ -4319,7 +4319,7 @@
       "macdHist": 14.358,
       "volumeOk": false,
       "dailyTrend": "down",
-      "updatedAt": "2026-12-30T23:39:14.764093+00:00"
+      "updatedAt": "2026-12-31T00:49:40.195116+00:00"
     },
     "gold": {
       "signal": "neutral",

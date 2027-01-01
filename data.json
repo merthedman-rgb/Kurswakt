@@ -232,12 +232,12 @@
     }
   },
   "fx": {
-    "DKK": 1.4999,
-    "EUR": 11.2299,
-    "GBP": 13.4971,
-    "NOK": 1.0611,
-    "USD": 10.6526,
-    "updatedAt": "2026-12-31T20:21:53.625601+00:00"
+    "DKK": 1.5009,
+    "EUR": 11.224,
+    "GBP": 13.4996,
+    "NOK": 1.0604,
+    "USD": 10.6584,
+    "updatedAt": "2027-01-01T01:29:48.204461+00:00"
   },
   "news": {
     "items": [
@@ -274,9 +274,9 @@
         "url": "https://www.placera.se/nyheter/kinnevik-har-fatt-en-ny-publik-blankare-2026-12-30"
       }
     ],
-    "updatedAt": "2026-12-31T20:21:54.431026+00:00"
+    "updatedAt": "2027-01-01T01:29:49.698255+00:00"
   },
-  "updatedAt": "2026-12-31T20:21:54.431090+00:00",
+  "updatedAt": "2027-01-01T01:29:49.698316+00:00",
   "indices": {
     "omx": {
       "value": 3380.7053,
@@ -385,10 +385,10 @@
       "updatedAt": "2026-12-31T20:21:52.188052+00:00"
     },
     "gold": {
-      "value": 3575.63,
-      "changeAbs": 55.01,
-      "changePercent": 1.563,
-      "updatedAt": "2026-12-31T20:21:52.797585+00:00"
+      "value": 3575.1,
+      "changeAbs": -4.8,
+      "changePercent": -0.134,
+      "updatedAt": "2027-01-01T01:29:47.565956+00:00"
     }
   },
   "indicesHistory": {
@@ -4307,19 +4307,19 @@
       "macdHist": 0.091,
       "volumeOk": false,
       "dailyTrend": "up",
-      "updatedAt": "2026-12-31T20:21:53.037198+00:00"
+      "updatedAt": "2027-01-01T01:29:47.764269+00:00"
     },
     "ndx": {
       "signal": "neutral",
       "since": "2026-09-10T23:23:48.926371+00:00",
-      "price": 27268.22,
-      "ma20": 27178.18,
-      "ma50": 27135.1,
-      "rsi": 71.56,
-      "macdHist": 12.612,
+      "price": 27264.36,
+      "ma20": 27214.62,
+      "ma50": 27151.04,
+      "rsi": 62.72,
+      "macdHist": 1.258,
       "volumeOk": false,
       "dailyTrend": "down",
-      "updatedAt": "2026-12-31T20:21:53.185926+00:00"
+      "updatedAt": "2027-01-01T01:29:47.886166+00:00"
     },
     "gold": {
       "signal": "neutral",

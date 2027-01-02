@@ -237,7 +237,7 @@
     "GBP": 13.5093,
     "NOK": 1.0604,
     "USD": 10.6584,
-    "updatedAt": "2027-01-01T20:57:11.395012+00:00"
+    "updatedAt": "2027-01-02T01:49:32.458316+00:00"
   },
   "news": {
     "items": [
@@ -274,9 +274,9 @@
         "url": "https://www.placera.se/nyheter/kinnevik-har-fatt-en-ny-publik-blankare-2026-12-30"
       }
     ],
-    "updatedAt": "2027-01-01T20:57:12.346691+00:00"
+    "updatedAt": "2027-01-02T01:49:33.762932+00:00"
   },
-  "updatedAt": "2027-01-01T20:57:12.346761+00:00",
+  "updatedAt": "2027-01-02T01:49:33.763001+00:00",
   "indices": {
     "omx": {
       "value": 3380.7053,
@@ -392,7 +392,7 @@
       "value": 3575.9,
       "changeAbs": -3.99,
       "changePercent": -0.112,
-      "updatedAt": "2027-01-01T20:57:10.664159+00:00"
+      "updatedAt": "2027-01-02T01:49:31.778870+00:00"
     }
   },
   "indicesHistory": {
@@ -4307,7 +4307,7 @@
       "macdHist": 0.091,
       "volumeOk": false,
       "dailyTrend": "up",
-      "updatedAt": "2027-01-01T20:57:10.875168+00:00"
+      "updatedAt": "2027-01-02T01:49:31.958641+00:00"
     },
     "ndx": {
       "signal": "neutral",
@@ -4319,7 +4319,7 @@
       "macdHist": 1.258,
       "volumeOk": false,
       "dailyTrend": "down",
-      "updatedAt": "2027-01-01T20:57:11.005011+00:00"
+      "updatedAt": "2027-01-02T01:49:32.116107+00:00"
     },
     "gold": {
       "signal": "neutral",
